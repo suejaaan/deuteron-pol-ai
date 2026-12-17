@@ -1,0 +1,13 @@
+# data stays local (collaborator data; large)
+raw_data/*
+!raw_data/.gitkeep
+!raw_data/README.md
+mc_data/
+*.npz
+*.h5
+*.pt
+*.pth
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+data_inspection/results/*.csv
