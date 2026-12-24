@@ -1,0 +1,20 @@
+screen: 37247 events, usable 31550; 32 picks  [0 s]
+block                  fmin 
+B1 wide 12-09 18-22    31.35    5
+B2 both 12-09 22-24    31.35    3
+                       31.55    3
+B3 narrow 12-10 00-04  31.55    5
+B4 both 12-10 04-06    31.35    3
+                       31.55    3
+B5 narrow 12-10 12-18  31.55    5
+B6 narrow 12-10 18-24  31.55    5
+screen of starts: [('wide_high 1site', 21047.1), ('wide_mid 1site', 21407.0), ('wide_high 2site', 21527.3), ('wide_mid 2site', 22213.9), ('narrow_mid 1site', 44705.4), ('narrow_mid 2site', 47448.0)] [20 s]
+joint fits done [3850 s]
+Traceback (most recent call last):
+  File "/Users/suejaan/Desktop/deuteron-pol-ai/labels/joint_fit.py", line 348, in <module>
+    main()
+  File "/Users/suejaan/Desktop/deuteron-pol-ai/labels/joint_fit.py", line 291, in main
+    df['dP_start'] = np.maximum((df.P_from_0_12 - df.P).abs(), (df.P_from_0_5 - df.P).abs())
+  File "/Users/suejaan/miniforge3/envs/torch_env/lib/python3.10/site-packages/pandas/core/generic.py", line 6318, in __getattr__
+    return object.__getattribute__(self, name)
+AttributeError: 'DataFrame' object has no attribute 'P_from_0_12'
